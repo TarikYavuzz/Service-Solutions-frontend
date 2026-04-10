@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+html {
+  /* Scrollbar çıksa da çıkmasa da o boşluğu hep koru (zıplamayı önler) */
+  scrollbar-gutter: stable;
+  overflow-y: scroll;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #0a0a0a;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page-fade {
+  animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
